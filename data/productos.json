@@ -7,7 +7,7 @@
       "moneda": "$U",
       "stock": 4,
       "descripcion": "Incluye: caña telescópica 2,10 m, reel frontal 4000 y línea monofilamento 0,30 mm. Ejemplo para probar el catálogo.",
-      "imagen": "",
+      "imagen": "img/productos/Tu primera dominada y cómo seguir sumando.png",
       "visible": true
     },
     {
@@ -17,7 +17,6 @@
       "moneda": "$U",
       "stock": 7,
       "descripcion": "Incluye: 6 señuelos minnow 9 cm y un pack de anzuelos Nº 4. Ejemplo para probar el catálogo.",
-      "imagen": "",
       "visible": true
     },
     {
@@ -27,7 +26,6 @@
       "moneda": "$U",
       "stock": 12,
       "descripcion": "Caña liviana para pesca de costa y río. Ejemplo para probar el catálogo.",
-      "imagen": "",
       "visible": true
     },
     {
@@ -37,7 +35,6 @@
       "moneda": "$U",
       "stock": 3,
       "descripcion": "Reel con 5 rulemanes y freno frontal. Ejemplo para probar el catálogo.",
-      "imagen": "",
       "visible": true
     },
     {
@@ -47,7 +44,6 @@
       "moneda": "$U",
       "stock": 25,
       "descripcion": "Señuelo flotante con dos anzuelos triples. Ejemplo para probar el catálogo.",
-      "imagen": "",
       "visible": true
     },
     {
@@ -57,7 +53,6 @@
       "moneda": "$U",
       "stock": 0,
       "descripcion": "Ejemplo de producto sin stock.",
-      "imagen": "",
       "visible": true
     },
     {
@@ -67,7 +62,6 @@
       "moneda": "$U",
       "stock": 40,
       "descripcion": "Anzuelos de acero al carbono. Ejemplo para probar el catálogo.",
-      "imagen": "",
       "visible": true
     },
     {
@@ -77,17 +71,14 @@
       "moneda": "$U",
       "stock": 8,
       "descripcion": "Bobina de 300 m. Ejemplo para probar el catálogo.",
-      "imagen": "",
       "visible": true
     },
     {
       "nombre": "Caja de pesca doble fondo",
       "categoria": "Líneas y accesorios",
-      "precio": null,
       "moneda": "$U",
       "stock": 5,
       "descripcion": "Ejemplo de producto sin precio cargado: muestra 'Consultar precio'.",
-      "imagen": "",
       "visible": true
     },
     {
@@ -97,7 +88,6 @@
       "moneda": "US$",
       "stock": 6,
       "descripcion": "Ejemplo de precio en dólares.",
-      "imagen": "",
       "visible": true
     }
   ]
